@@ -1,4 +1,17 @@
 {
+  "redirects": [
+    {
+      "source": "/((?!api/cron/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://tv.xingcheno.asia/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/fonts/inter-var-latin.woff2",
